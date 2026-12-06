@@ -1,7 +1,12 @@
-﻿// See https://aka.ms/new-console-template for more information
+﻿using System.Drawing;
+using System.Reflection.Metadata.Ecma335;
+using System.Windows.Markup;
 
-Console.WriteLine(Convert.ToString( Season.Winter));
+string? name;
 
+name = Console.ReadLine();
 
-enum Season { Winter, Spring, Summer, Fall};
-
+if (name != null)
+{
+    Console.WriteLine(name);
+}

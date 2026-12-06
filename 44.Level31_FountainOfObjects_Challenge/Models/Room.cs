@@ -9,11 +9,13 @@ namespace _44.Level31_FountainOfObjects_Challenge
     {
         private RoomType Type { get; set; }
 
+        //Parameterless Constructor 
         public Room()
         {
             Type = RoomType.Empty;
         }
 
+        // Constructor
         public Room(RoomType _type)
         {
             Type = _type;

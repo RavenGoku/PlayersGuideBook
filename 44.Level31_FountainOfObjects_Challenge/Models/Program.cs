@@ -1,5 +1,4 @@
-﻿
-/* ---------------- THE FOUNTAIN OF OBJECTS ----------------
+﻿/* ---------------- THE FOUNTAIN OF OBJECTS ----------------
                        Level 31
                         500 XP
 
@@ -57,11 +56,18 @@
 
 namespace _44.Level31_FountainOfObjects_Challenge
 {
+    using Enums;
+
     internal class Program
     {
         static void Main(string[] args)
         {
             Board newBoard = new();
+            Room smallRoom = new();
+
+            smallRoom.ChangeType(RoomType.Entrance);
+
+            //cc
         }
     }
 }

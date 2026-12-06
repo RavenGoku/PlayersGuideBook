@@ -14,7 +14,7 @@ namespace _44.Level31_FountainOfObjects_Challenge
         // Constructor
         public Board()
         {
-            Rooms = new Room[3, 3];
+            Rooms = new Room[4, 4];
             for (int i = 0; i < Rooms.GetLength(0); i++) // for now
             {
                 for (int j = 0; j < Rooms.GetLength(1); j++)

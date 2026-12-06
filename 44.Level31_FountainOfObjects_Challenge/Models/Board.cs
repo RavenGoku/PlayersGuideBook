@@ -22,11 +22,13 @@ namespace _44.Level31_FountainOfObjects_Challenge
                     if (i == 0 && j == 0)
                     {
                         Rooms[i, j] = new Room(Enums.RoomType.Entrance);
+                        continue;
                     }
 
                     if (i == 0 && j == 2)
                     {
                         Rooms[i, j] = new Room(Enums.RoomType.Fountain);
+                        continue;
                     }
 
                     Rooms[i, j] = new Room();

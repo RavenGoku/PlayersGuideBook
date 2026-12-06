@@ -14,6 +14,11 @@ namespace _44.Level31_FountainOfObjects_Challenge
             Type = RoomType.Empty;
         }
 
+        public Room(RoomType _type)
+        {
+            Type = _type;
+        }
+
         public void ChangeType(RoomType change)
         {
             Type = change;

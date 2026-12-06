@@ -63,11 +63,6 @@ namespace _44.Level31_FountainOfObjects_Challenge
         static void Main(string[] args)
         {
             Board newBoard = new();
-            Room smallRoom = new();
-
-            smallRoom.ChangeType(RoomType.Entrance);
-
-            //cc
         }
     }
 }

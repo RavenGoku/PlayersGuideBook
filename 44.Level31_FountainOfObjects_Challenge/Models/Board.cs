@@ -19,6 +19,16 @@ namespace _44.Level31_FountainOfObjects_Challenge
             {
                 for (int j = 0; j < Rooms.GetLength(1); j++)
                 {
+                    if (i == 0 && j == 0)
+                    {
+                        Rooms[i, j] = new Room(Enums.RoomType.Entrance);
+                    }
+
+                    if (i == 0 && j == 2)
+                    {
+                        Rooms[i, j] = new Room(Enums.RoomType.Fountain);
+                    }
+
                     Rooms[i, j] = new Room();
                 }
             }

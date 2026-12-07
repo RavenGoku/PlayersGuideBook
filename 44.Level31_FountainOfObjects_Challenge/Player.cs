@@ -8,18 +8,18 @@ namespace _44.Level31_FountainOfObjects_Challenge
     internal class Player
     {
         //Player position in the cavern grid
-        public int positionX { get; set; }
-        public int positionY { get; set; }
+        public int Row { get; set; }
+        public int Column { get; set; }
 
         public Player()
         {
-            positionX = 0;
-            positionY = 0;
+            Row = 0;
+            Column = 0;
         }
 
-        public void Move(ICommand Command, Board board)
+        public void PerformAction(ICommand command, Board board)
         {
-            Command.Execute(this, board);
+            command.Execute(this, board);
         }
     }
 }

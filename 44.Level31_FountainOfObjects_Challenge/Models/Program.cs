@@ -63,6 +63,8 @@ namespace _44.Level31_FountainOfObjects_Challenge
         static void Main(string[] args)
         {
             Board newBoard = new();
+
+            Console.WriteLine($" Room lenght: {newBoard.GetLenght(0)}");
         }
     }
 }

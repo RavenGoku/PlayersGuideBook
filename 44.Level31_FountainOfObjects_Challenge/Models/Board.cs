@@ -35,6 +35,20 @@ namespace _44.Level31_FountainOfObjects_Challenge
                 }
             }
         }
+
+        public int GetLenght(int dimension)
+        {
+            return Rooms.GetLength(dimension);
+        }
+
+        public bool IsPositionValid(int row, int column)
+        {
+            if (row >= Rooms.GetLength(0) || row < 0 ||
+                column >= Rooms.GetLength(1) || column < 0)
+                return false;
+
+            return true;
+        }
     }
 
     //TODO: Make a BoardSize enum to allow for different sized boards. This will be useful for future challenges.
